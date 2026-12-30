@@ -1,0 +1,17 @@
+MAC + WINDOWS DESKTOP EXCEL SETUP
+
+1. Install Python 3 and desktop Microsoft Excel.
+2. Install dependency: python -m pip install -r requirements.txt
+   On Mac, use python3 if python is unavailable.
+3. Open Kalshi_BTC_Perps_Mac_Windows_Live.xlsx in desktop Excel.
+4. Enter your exact Kalshi BTC perps market ticker in Setup!B4.
+5. In a terminal opened in this folder, run:
+   python kalshi_cross_platform_live.py
+6. Leave Excel and the terminal open. Default refresh: 15 seconds.
+7. Live Quotes!K2 shows status; Live Quotes!E2 shows BTC-equivalent price.
+8. Ctrl+C stops the connector. Save Excel normally when desired.
+
+No real orders are placed. API access and exact ticker are required.
+The connector is not yet confirmed against your live Kalshi account.
+REST polling is not tick streaming. Excel browser is not supported.
+See README.md for safety details.

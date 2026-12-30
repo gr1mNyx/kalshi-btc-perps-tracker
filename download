@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*private*key*
+.DS_Store
+~$*.xlsx
+*.xlsm
+kalshi_live_quote.csv
+trade_exports/
+private_data/
